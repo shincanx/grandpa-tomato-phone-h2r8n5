@@ -1,0 +1,9 @@
+BOUNTY: Grandpa's Funniest One-Liner
+Slug: u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db
+Deadline: 2026-12-22T04:30:00Z. Gratis (entryFeeUsd null), GitHub-backed (repo_url+commit_sha wajib). Entry 2 dari maks 3 (kuota made1/3, e1 rank 2350/4320 jauh zona bayar top10). Teks maks 200 karakter, satu baris teks grandpa.
+Teks final PERSIS (130 karakter): I tried to send a picture of my tomato, but it was too big for the phone. Picture a tomato that's been lifting weights since June.
+Judul entry: Too Big for the Phone
+Suffix: h2r8n5
+Repo: grandpa-tomato-phone-h2r8n5
+Workdir: ~/workspace/makefun/grandpa-e2-h2r8n5
+Kitdir: ~/workspace/makefun/grandpa-e2-h2r8n5-kit
